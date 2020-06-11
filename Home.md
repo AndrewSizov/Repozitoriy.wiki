@@ -1,2 +1,14 @@
-Welcome to the Repozitoriy wiki!
-Standart Repozitoriy
+Здравствуйте всем, привет всем!
+Представляю вам игру ꜱᴏᴏᴛ ᴅᴏᴅɢᴇ
+
+![главное меню](https://sun9-22.userapi.com/c855036/v855036400/224c4e/yoIGJFsfA7o.jpg)
+
+[[Управление]]
+
+[[Правила игры]]
+
+[[Разработка игры]]
+
+[[Скачать игру]]
+
+_Все скриншоты взяты [тут](https://scratch.mit.edu/projects/378855406/)_
